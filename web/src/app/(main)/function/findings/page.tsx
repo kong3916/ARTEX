@@ -1048,8 +1048,8 @@ export default function FindingsPage() {
           })}
         </div>
 
-        <div className="scrollbar-none flex min-w-0 flex-nowrap items-center gap-2 overflow-x-auto pb-1">
-          <InputGroup className="w-72 shrink-0">
+        <div className="flex min-w-0 flex-wrap items-center gap-2">
+          <InputGroup className="w-64 shrink-0">
             <InputGroupInput
               type="search"
               value={search}
@@ -1150,7 +1150,7 @@ export default function FindingsPage() {
             </SelectContent>
           </Select>
 
-          <div className="ml-auto flex shrink-0 items-center gap-3">
+          <div className="ml-auto flex flex-wrap items-center gap-2">
             {selectedIds.size > 0 && (
               <span className="text-xs text-muted-foreground tabular-nums">
                 {ui("screen.7ecf1cde648680")}
